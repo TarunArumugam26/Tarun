@@ -1,7 +1,7 @@
-#Hi,I'm Tarun 🧛
+# Hi,I'm Tarun 🧛
 
-🧠 Computer Science Student <br/>
-🎓Student at SASTRA<br/>
+# 🧠 Computer Science Student <br/>
+# 🎓Student at SASTRA<br/>
 
 
 ## 🌐 Socials:
